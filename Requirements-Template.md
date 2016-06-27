@@ -2,7 +2,7 @@
 
 **Description:**
 
-This will be the main content of the PDG Poetry site. Everything from the poets names, their bios, samples of their well-known works, pictures, videos, and related links will be laid out here. Content presentation will be responsive, and will meet and accessibility tests.
+This will be the main content of the PDG Poetry site. Everything from the poets names, their bios, samples of their well-known works, pictures, videos, and related links will be laid out here. Content presentation will be responsive, and will meet accessibility tests.
 
 **Requirements**
 
